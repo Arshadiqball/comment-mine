@@ -1,0 +1,26 @@
+{
+  "comments": [
+    "How do I start sql as a beginner?",
+    "How do I start sql if I am a beginner?",
+    "Should I start sql as a beginner today please?",
+    "Which microphone should I use to record my voice?",
+    "Which microphone do you use to record your voice?",
+    "What microphone can record a voice clearly?",
+    "Where did you buy that chair?",
+    "Nice video"
+  ],
+  "videos": [
+    {
+      "title": "Start here: How do I start sql as a beginner?",
+      "hook": "The comments already asked this.",
+      "proof_comment": "Should I start sql as a beginner today please?",
+      "question": "How do I start sql as a beginner?"
+    },
+    {
+      "title": "Start here: What microphone can record a voice clearly?",
+      "hook": "The comments already asked this.",
+      "proof_comment": "Which microphone do you use to record your voice?",
+      "question": "What microphone can record a voice clearly?"
+    }
+  ]
+}
